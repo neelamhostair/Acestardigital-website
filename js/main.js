@@ -64,28 +64,28 @@ function renderHeader() {
   if (!el) return;
   const page = document.body.dataset.page;
   const ddItems = SERVICES.map(
-    (s) => `<a href="services.html#${s.id}"><span class="ico">${svg(s.icon)}</span><span><strong>${s.name}</strong><span>${s.short}</span></span></a>`
+    (s) => `<a href="/${s.id}"><span class="ico">${svg(s.icon)}</span><span><strong>${s.name}</strong><span>${s.short}</span></span></a>`
   ).join("");
   el.className = "header";
   el.innerHTML = `
   <nav class="nav container" aria-label="Main">
-    <a href="index.html" class="logo" aria-label="${SITE.name} home">
+    <a href="/" class="logo" aria-label="${SITE.name} home">
       <img class="logo-img" src="images/logo.png" alt="AceStar Digital logo" width="48" height="48">
       <span>AceStar<small>Digital</small></span>
     </a>
     <ul class="nav-links" id="nav-links">
-      <li><a href="index.html" class="${page === "home" ? "active" : ""}">Home</a></li>
+      <li><a href="/" class="${page === "home" ? "active" : ""}">Home</a></li>
       <li class="has-dd">
-        <a href="services.html" class="${page === "services" ? "active" : ""}" data-dd>Services ${svg("chev").replace("<svg", '<svg class="chev"')}</a>
+        <a href="/services" class="${page === "services" ? "active" : ""}" data-dd>Services ${svg("chev").replace("<svg", '<svg class="chev"')}</a>
         <div class="dropdown">${ddItems}</div>
       </li>
-      <li><a href="index.html#pricing">Pricing</a></li>
-      <li><a href="about.html" class="${page === "about" ? "active" : ""}">About</a></li>
-      <li><a href="contact.html" class="${page === "contact" ? "active" : ""}">Contact</a></li>
-      <li class="mobile-cta"><a href="contact.html" class="btn btn--primary btn--block">Get a Free Audit</a></li>
+      <li><a href="/#pricing">Pricing</a></li>
+      <li><a href="/about" class="${page === "about" ? "active" : ""}">About</a></li>
+      <li><a href="/contact" class="${page === "contact" ? "active" : ""}">Contact</a></li>
+      <li class="mobile-cta"><a href="/contact" class="btn btn--primary btn--block">Get a Free Audit</a></li>
     </ul>
     <div class="nav-cta">
-      <a href="contact.html" class="btn btn--primary">Get a Free Audit ${svg("arrow")}</a>
+      <a href="/contact" class="btn btn--primary">Get a Free Audit ${svg("arrow")}</a>
       <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">${svg("menu")}</button>
     </div>
   </nav>`;
@@ -100,7 +100,7 @@ function renderFooter() {
   <div class="container">
     <div class="footer-grid">
       <div class="about">
-        <a href="index.html" class="logo"><img class="logo-img" src="images/logo.png" alt="AceStar Digital logo" width="48" height="48"><span>AceStar<small>Digital</small></span></a>
+        <a href="/" class="logo"><img class="logo-img" src="images/logo.png" alt="AceStar Digital logo" width="48" height="48"><span>AceStar<small>Digital</small></span></a>
         <p><strong>#1 Digital Marketing Agency</strong><br>A full-service digital marketing & AI automation agency helping businesses get found, get leads and grow — all under one roof.</p>
         <div class="socials">
           <a href="#" aria-label="Instagram">${svg("ig")}</a>
@@ -111,18 +111,18 @@ function renderFooter() {
       </div>
       <div>
         <h4>Services</h4>
-        <ul>${SERVICES.slice(0, 7).map((s) => `<li><a href="services.html#${s.id}">${s.name}</a></li>`).join("")}</ul>
+        <ul>${SERVICES.slice(0, 7).map((s) => `<li><a href="/${s.id}">${s.name}</a></li>`).join("")}</ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="services.html#ai-automation">AI Automation</a></li>
-          <li><a href="services.html#branding">Branding</a></li>
-          <li><a href="services.html#email-whatsapp">Email & WhatsApp</a></li>
-          <li><a href="index.html#pricing">Pricing</a></li>
-          <li><a href="index.html#faq">FAQ</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/ai-automation">AI Automation</a></li>
+          <li><a href="/branding">Branding</a></li>
+          <li><a href="/email-whatsapp">Email & WhatsApp</a></li>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="/contact">Contact</a></li>
         </ul>
       </div>
       <div>
@@ -227,12 +227,12 @@ function initInteractions() {
   );
 
   // Services page: highlight active sub-nav
-  const subLinks = document.querySelectorAll(".svc-nav a");
+  const subLinks = document.body.dataset.service ? [] : document.querySelectorAll(".svc-nav a");
   if (subLinks.length) {
     const so = new IntersectionObserver((entries) => {
       entries.forEach((e) => {
         if (e.isIntersecting) {
-          subLinks.forEach((l) => l.classList.toggle("active", l.getAttribute("href") === `#${e.target.id}`));
+          subLinks.forEach((l) => l.classList.toggle("active", l.getAttribute("href") === `/${e.target.id}`));
         }
       });
     }, { rootMargin: "-45% 0px -50% 0px" });
@@ -263,6 +263,11 @@ function initInteractions() {
       form.closest(".form").classList.add("sent");
     });
   }
+}
+
+// Old /services#name links -> the service's own page
+if (document.body.dataset.page === "services" && !document.body.dataset.service && SERVICES.some((s) => `#${s.id}` === location.hash)) {
+  location.replace(`/${location.hash.slice(1)}`);
 }
 
 renderHeader();
