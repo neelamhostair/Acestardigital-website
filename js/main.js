@@ -4,9 +4,9 @@
    ========================================================= */
 const SITE = {
   name: "Ace Star Digital",
-  phone: "+91 00000 00000",          // TODO: replace with real number
-  phoneHref: "tel:+910000000000",
-  whatsapp: "910000000000",          // TODO: country code + number, digits only
+  phone: "+91 93263 91157",
+  phoneHref: "tel:+919326391157",
+  whatsapp: "919326391157",          // country code + number, digits only
   email: "hello@acestardigital.com", // TODO: replace with real email
   address: "Your Office Address, City, India", // TODO
   hours: "Mon – Sat, 10:00 AM – 7:00 PM",
