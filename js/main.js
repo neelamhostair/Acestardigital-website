@@ -7,7 +7,7 @@ const SITE = {
   phone: "+91 93263 91157",
   phoneHref: "tel:+919326391157",
   whatsapp: "919326391157",          // country code + number, digits only
-  email: "hello@acestardigital.com", // TODO: replace with real email
+  email: "info@acestardigital.com",
   address: "Shop 2, Plot 69, Tulsi Aura, Sector 21, Ulwe, Navi Mumbai",
   branch: "20, Sabhawato ki Dhani, Amrit Nagar, Jodhpur",
   udaipur: "47, Panch Devi Marg, Cheerwa, Chandpole, Ambamata, Udaipur, Rajasthan",
