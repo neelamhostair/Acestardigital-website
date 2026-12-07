@@ -136,11 +136,6 @@ function renderFooter() {
           <li><strong>Jodhpur:</strong> ${SITE.branch}</li>
           <li><strong>Udaipur:</strong> ${SITE.udaipur}</li>
         </ul>
-        <h4 style="margin-top:1.5rem">Monthly growth tips</h4>
-        <form class="newsletter" onsubmit="event.preventDefault(); this.innerHTML='<p style=&quot;margin:0;color:var(--ok)&quot;>Thanks — you\\'re subscribed!</p>'">
-          <input type="email" required placeholder="Your email" aria-label="Email address">
-          <button class="btn btn--primary" type="submit">Join</button>
-        </form>
       </div>
     </div>
     <div class="footer-bottom">
