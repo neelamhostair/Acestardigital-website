@@ -145,7 +145,7 @@ function renderFooter() {
     </div>
     <div class="footer-bottom">
       <span>© ${year} ${SITE.name}. All rights reserved.</span>
-      <span><a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Terms</a></span>
+      <span><a href="/privacy">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Terms</a></span>
     </div>
   </div>`;
 
