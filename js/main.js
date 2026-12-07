@@ -105,7 +105,7 @@ function renderFooter() {
         <div class="socials">
           <a href="#" aria-label="Instagram">${svg("ig")}</a>
           <a href="#" aria-label="Facebook">${svg("fb")}</a>
-          <a href="#" aria-label="LinkedIn">${svg("li")}</a>
+          <a href="https://www.linkedin.com/company/acestardigital/" target="_blank" rel="noopener" aria-label="LinkedIn">${svg("li")}</a>
           <a href="#" aria-label="YouTube">${svg("yt")}</a>
         </div>
       </div>
