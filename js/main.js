@@ -9,7 +9,7 @@ const SITE = {
   whatsapp: "919326391157",          // country code + number, digits only
   email: "info@acestardigital.com",
   address: "Shop 2, Plot 69, Tulsi Aura, Sector 21, Ulwe, Navi Mumbai",
-  branch: "20, Sabhawato ki Dhani, Amrit Nagar, Jodhpur",
+  branch: "Tempo Stand, 20, Amrit Nagar, Sabhawto ki Dhani 25, Jodhpur, Rajasthan 342001",
   udaipur: "47, Panch Devi Marg, Cheerwa, Chandpole, Ambamata, Udaipur, Rajasthan",
   hours: "Mon – Sat, 10:00 AM – 7:00 PM",
 };
