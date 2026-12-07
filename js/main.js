@@ -1,9 +1,9 @@
 /* =========================================================
-   Ace Star Digital — shared header, footer & interactions
+   AceStar Digital — shared header, footer & interactions
    Edit SITE below to change contact details everywhere.
    ========================================================= */
 const SITE = {
-  name: "Ace Star Digital",
+  name: "AceStar Digital",
   phone: "+91 93263 91157",
   phoneHref: "tel:+919326391157",
   whatsapp: "919326391157",          // country code + number, digits only
@@ -70,8 +70,8 @@ function renderHeader() {
   el.innerHTML = `
   <nav class="nav container" aria-label="Main">
     <a href="index.html" class="logo" aria-label="${SITE.name} home">
-      <img class="logo-img" src="images/logo.png" alt="Ace Star Digital logo" width="48" height="48">
-      <span>Ace Star<small>Digital</small></span>
+      <img class="logo-img" src="images/logo.png" alt="AceStar Digital logo" width="48" height="48">
+      <span>AceStar<small>Digital</small></span>
     </a>
     <ul class="nav-links" id="nav-links">
       <li><a href="index.html" class="${page === "home" ? "active" : ""}">Home</a></li>
@@ -100,7 +100,7 @@ function renderFooter() {
   <div class="container">
     <div class="footer-grid">
       <div class="about">
-        <a href="index.html" class="logo"><img class="logo-img" src="images/logo.png" alt="Ace Star Digital logo" width="48" height="48"><span>Ace Star<small>Digital</small></span></a>
+        <a href="index.html" class="logo"><img class="logo-img" src="images/logo.png" alt="AceStar Digital logo" width="48" height="48"><span>AceStar<small>Digital</small></span></a>
         <p>A full-service digital marketing & AI automation agency helping businesses get found, get leads and grow — all under one roof.</p>
         <div class="socials">
           <a href="#" aria-label="Instagram">${svg("ig")}</a>
@@ -149,7 +149,7 @@ function renderFooter() {
 
   const wa = document.createElement("a");
   wa.className = "wa-float";
-  wa.href = `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent("Hi Ace Star Digital, I'd like to grow my business online.")}`;
+  wa.href = `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent("Hi AceStar Digital, I'd like to grow my business online.")}`;
   wa.target = "_blank";
   wa.rel = "noopener";
   wa.setAttribute("aria-label", "Chat on WhatsApp");
