@@ -8,7 +8,8 @@ const SITE = {
   phoneHref: "tel:+919326391157",
   whatsapp: "919326391157",          // country code + number, digits only
   email: "hello@acestardigital.com", // TODO: replace with real email
-  address: "Your Office Address, City, India", // TODO
+  address: "Shop 2, Plot 69, Tulsi Aura, Sector 21, Ulwe, Navi Mumbai",
+  branch: "20, Sabhawato ki Dhani, Amrit Nagar, Jodhpur",
   hours: "Mon – Sat, 10:00 AM – 7:00 PM",
 };
 
@@ -128,7 +129,8 @@ function renderFooter() {
         <ul>
           <li><a href="${SITE.phoneHref}">${SITE.phone}</a></li>
           <li><a href="mailto:${SITE.email}">${SITE.email}</a></li>
-          <li>${SITE.address}</li>
+          <li><strong>Navi Mumbai:</strong> ${SITE.address}</li>
+          <li><strong>Jodhpur:</strong> ${SITE.branch}</li>
         </ul>
         <h4 style="margin-top:1.5rem">Monthly growth tips</h4>
         <form class="newsletter" onsubmit="event.preventDefault(); this.innerHTML='<p style=&quot;margin:0;color:var(--ok)&quot;>Thanks — you\\'re subscribed!</p>'">
