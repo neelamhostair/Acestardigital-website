@@ -68,7 +68,7 @@ function renderHeader() {
   el.innerHTML = `
   <nav class="nav container" aria-label="Main">
     <a href="index.html" class="logo" aria-label="${SITE.name} home">
-      <span class="logo-mark">${svg("star")}</span>
+      <img class="logo-img" src="images/logo.png" alt="Ace Star Digital logo" width="48" height="48">
       <span>Ace Star<small>Digital</small></span>
     </a>
     <ul class="nav-links" id="nav-links">
@@ -98,7 +98,7 @@ function renderFooter() {
   <div class="container">
     <div class="footer-grid">
       <div class="about">
-        <a href="index.html" class="logo"><span class="logo-mark">${svg("star")}</span><span>Ace Star<small>Digital</small></span></a>
+        <a href="index.html" class="logo"><img class="logo-img" src="images/logo.png" alt="Ace Star Digital logo" width="48" height="48"><span>Ace Star<small>Digital</small></span></a>
         <p>A full-service digital marketing & AI automation agency helping businesses get found, get leads and grow — all under one roof.</p>
         <div class="socials">
           <a href="#" aria-label="Instagram">${svg("ig")}</a>
