@@ -239,7 +239,7 @@ function initInteractions() {
     document.querySelectorAll(".svc[id]").forEach((s) => so.observe(s));
   }
 
-  // Contact form -> opens WhatsApp with the enquiry (no backend needed)
+  // Contact form -> emails the enquiry and opens WhatsApp
   const form = document.getElementById("enquiry-form");
   if (form) {
     const params = new URLSearchParams(location.search);
@@ -253,6 +253,13 @@ function initInteractions() {
       const services = d.getAll("services").join(", ") || "Not specified";
       const msg = `New enquiry from website\n\nName: ${d.get("name")}\nPhone: ${d.get("phone")}\nEmail: ${d.get("email")}\nBusiness: ${d.get("business") || "-"}\nBudget: ${d.get("budget")}\nServices: ${services}\n\n${d.get("message") || ""}`;
       window.open(`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+      // Email copy of the enquiry (FormSubmit)
+      d.delete("services");
+      d.append("services", services);
+      d.append("_subject", `New website enquiry from ${d.get("name")}`);
+      d.append("_template", "table");
+      fetch(`https://formsubmit.co/ajax/${SITE.email}`, { method: "POST", headers: { Accept: "application/json" }, body: d, keepalive: true })
+        .catch((err) => console.error("Enquiry email failed", err));
       form.closest(".form").classList.add("sent");
     });
   }
