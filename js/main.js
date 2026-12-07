@@ -80,6 +80,7 @@ function renderHeader() {
         <div class="dropdown">${ddItems}</div>
       </li>
       <li><a href="/#pricing">Pricing</a></li>
+      <li><a href="/blog" class="${page === "blog" ? "active" : ""}">Blog</a></li>
       <li><a href="/about" class="${page === "about" ? "active" : ""}">About</a></li>
       <li><a href="/contact" class="${page === "contact" ? "active" : ""}">Contact</a></li>
       <li class="mobile-cta"><a href="/contact" class="btn btn--primary btn--block">Get a Free Audit</a></li>
@@ -117,6 +118,7 @@ function renderFooter() {
         <h4>Company</h4>
         <ul>
           <li><a href="/about">About Us</a></li>
+          <li><a href="/blog">Blog</a></li>
           <li><a href="/ai-automation">AI Automation</a></li>
           <li><a href="/branding">Branding</a></li>
           <li><a href="/email-whatsapp">Email & WhatsApp</a></li>
