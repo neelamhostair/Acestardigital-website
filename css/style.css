@@ -451,3 +451,15 @@ ul { padding: 0; margin: 0; list-style: none; }
 .pricing .plan { padding: 2.25rem 1.4rem; }
 @media (max-width: 1100px) { .pricing { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) { .pricing { grid-template-columns: 1fr; } }
+
+/* ---------- Founder ---------- */
+.founder { display: grid; grid-template-columns: minmax(0, 380px) 1fr; gap: 3rem; align-items: start; }
+.founder-photo img { width: 100%; height: auto; border-radius: 22px; box-shadow: var(--shadow); }
+.founder-name { font-size: 1.8rem; margin-bottom: .2rem; }
+.founder-role { color: var(--brand); font-weight: 600; }
+.founder-role a, .founder-role a:visited { text-decoration: underline; }
+.founder h4 { margin-top: 1.6rem; }
+.founder-list { list-style: disc; padding-left: 1.2rem; color: var(--muted); }
+.founder-tags { margin-top: 0; }
+.founder blockquote { margin: 1.8rem 0 0; padding-left: 1rem; border-left: 3px solid var(--brand-2); font-style: italic; }
+@media (max-width: 800px) { .founder { grid-template-columns: 1fr; } .founder-photo { max-width: 380px; margin: 0 auto; } }
