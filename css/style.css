@@ -354,7 +354,7 @@ ul { padding: 0; margin: 0; list-style: none; }
 
 /* ---------- Footer ---------- */
 .footer { padding: 5rem 0 2rem; border-top: 1px solid var(--line); background: var(--bg-2); }
-.footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.2fr; gap: 3rem; margin-bottom: 3rem; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr .9fr 1.3fr; gap: 2.4rem; margin-bottom: 3rem; }
 .footer h4 { font-size: 1rem; margin-bottom: 1.2rem; }
 .footer ul { display: grid; gap: .6rem; }
 .footer li a, .footer li { font-size: .92rem; color: var(--muted); transition: color .2s; }
@@ -463,3 +463,7 @@ ul { padding: 0; margin: 0; list-style: none; }
 .founder-tags { margin-top: 0; }
 .founder blockquote { margin: 1.8rem 0 0; padding-left: 1rem; border-left: 3px solid var(--brand-2); font-style: italic; }
 @media (max-width: 800px) { .founder { grid-template-columns: 1fr; } .founder-photo { max-width: 380px; margin: 0 auto; } }
+
+/* ---------- Location pages ---------- */
+.loc-map { width: 100%; height: 380px; border: 0; border-radius: 18px; box-shadow: 0 12px 32px rgba(46,49,146,.12); background: #eef3fb; }
+@media (max-width: 760px) { .loc-map { height: 300px; } }

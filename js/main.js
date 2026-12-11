@@ -128,6 +128,14 @@ function renderFooter() {
         </ul>
       </div>
       <div>
+        <h4>Locations</h4>
+        <ul>
+          <li><a href="/digital-marketing-agency-navi-mumbai">Navi Mumbai</a></li>
+          <li><a href="/digital-marketing-agency-jodhpur">Jodhpur</a></li>
+          <li><a href="/digital-marketing-agency-udaipur">Udaipur</a></li>
+        </ul>
+      </div>
+      <div>
         <h4>Get in touch</h4>
         <ul>
           <li><a href="${SITE.phoneHref}">${SITE.phone}</a></li>
