@@ -71,7 +71,7 @@ function renderHeader() {
   <nav class="nav container" aria-label="Main">
     <a href="/" class="logo" aria-label="${SITE.name} home">
       <img class="logo-img" src="images/logo.png" alt="AceStar Digital logo" width="48" height="48">
-      <span>AceStar<small>Digital</small></span>
+      <span>AceStar<small>Digital Marketing Agency</small></span>
     </a>
     <ul class="nav-links" id="nav-links">
       <li><a href="/" class="${page === "home" ? "active" : ""}">Home</a></li>
@@ -101,7 +101,7 @@ function renderFooter() {
   <div class="container">
     <div class="footer-grid">
       <div class="about">
-        <a href="/" class="logo"><img class="logo-img" src="images/logo.png" alt="AceStar Digital logo" width="48" height="48"><span>AceStar<small>Digital</small></span></a>
+        <a href="/" class="logo"><img class="logo-img" src="images/logo.png" alt="AceStar Digital logo" width="48" height="48"><span>AceStar<small>Digital Marketing Agency</small></span></a>
         <p><strong>#1 Digital Marketing Agency</strong><br>A full-service digital marketing & AI automation agency helping businesses get found, get leads and grow — all under one roof.</p>
         <div class="socials">
           <a href="#" aria-label="Instagram">${svg("ig")}</a>
