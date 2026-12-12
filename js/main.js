@@ -255,8 +255,12 @@ function initInteractions() {
     form.addEventListener("submit", (e) => {
       e.preventDefault();
       const d = new FormData(form);
-      const services = d.getAll("services").join(", ") || "Not specified";
-      const msg = `New enquiry from website\n\nName: ${d.get("name")}\nPhone: ${d.get("phone")}\nEmail: ${d.get("email")}\nBusiness: ${d.get("business") || "-"}\nBudget: ${d.get("budget")}\nServices: ${services}\n\n${d.get("message") || ""}`;
+      const services = d.getAll("services").filter(Boolean).join(", ") || "Not specified";
+      // The home page form is shorter, so only include the fields this form has
+      const lines = [["Name", "name"], ["Phone", "phone"], ["Email", "email"], ["Business", "business"], ["Budget", "budget"]]
+        .filter(([, key]) => d.has(key))
+        .map(([label, key]) => `${label}: ${d.get(key) || "-"}`);
+      const msg = `New enquiry from website\n\n${lines.join("\n")}\nServices: ${services}\n\n${d.get("message") || ""}`;
       window.open(`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
       // Email copy of the enquiry (FormSubmit)
       d.delete("services");
