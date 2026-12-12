@@ -104,10 +104,7 @@ function renderFooter() {
         <a href="/" class="logo"><img class="logo-img" src="images/logo.png" alt="AceStar Digital logo" width="48" height="48"><span>AceStar<small>Digital Marketing Agency</small></span></a>
         <p><strong>#1 Digital Marketing Agency</strong><br>A full-service digital marketing & AI automation agency helping businesses get found, get leads and grow — all under one roof.</p>
         <div class="socials">
-          <a href="#" aria-label="Instagram">${svg("ig")}</a>
-          <a href="#" aria-label="Facebook">${svg("fb")}</a>
           <a href="https://www.linkedin.com/company/acestardigital/" target="_blank" rel="noopener" aria-label="LinkedIn">${svg("li")}</a>
-          <a href="#" aria-label="YouTube">${svg("yt")}</a>
         </div>
       </div>
       <div>
