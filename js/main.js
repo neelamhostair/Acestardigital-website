@@ -132,7 +132,11 @@ function renderFooter() {
         <ul>
           <li><a href="/digital-marketing-agency-navi-mumbai">Navi Mumbai</a></li>
           <li><a href="/digital-marketing-agency-jodhpur">Jodhpur</a></li>
+          <li><a href="/seo-company-jodhpur">SEO Company Jodhpur</a></li>
+          <li><a href="/website-design-company-jodhpur">Website Design Jodhpur</a></li>
           <li><a href="/digital-marketing-agency-udaipur">Udaipur</a></li>
+          <li><a href="/seo-company-udaipur">SEO Company Udaipur</a></li>
+          <li><a href="/website-design-company-udaipur">Website Design Udaipur</a></li>
           <li><a href="/digital-marketing-agency-pune">Pune</a></li>
           <li><a href="/digital-marketing-agency-jaipur">Jaipur</a></li>
         </ul>
