@@ -335,7 +335,7 @@ ul { padding: 0; margin: 0; list-style: none; }
 .form { padding: 2.25rem; border-radius: 22px; background: var(--surface); border: 1px solid var(--line); }
 .form h3 { margin-bottom: .3rem; }
 .form .form-title { font-size: 1.17rem; margin-bottom: .3rem; }
-.post p a { color: var(--brand); text-decoration: underline; }
+.post p a, .svc p a { color: var(--brand); text-decoration: underline; }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 .field { display: grid; gap: .4rem; margin-bottom: 1rem; }
 .field label { font-size: .85rem; font-weight: 500; }
