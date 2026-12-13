@@ -108,11 +108,11 @@ function renderFooter() {
         </div>
       </div>
       <div>
-        <h4>Services</h4>
+        <p class="foot-title">Services</p>
         <ul>${SERVICES.slice(0, 7).map((s) => `<li><a href="/${s.id}">${s.name}</a></li>`).join("")}</ul>
       </div>
       <div>
-        <h4>Company</h4>
+        <p class="foot-title">Company</p>
         <ul>
           <li><a href="/about">About Us</a></li>
           <li><a href="/blog">Blog</a></li>
@@ -125,7 +125,7 @@ function renderFooter() {
         </ul>
       </div>
       <div>
-        <h4>Locations</h4>
+        <p class="foot-title">Locations</p>
         <ul>
           <li><a href="/digital-marketing-agency-navi-mumbai">Navi Mumbai</a></li>
           <li><a href="/digital-marketing-agency-jodhpur">Jodhpur</a></li>
@@ -137,7 +137,7 @@ function renderFooter() {
         </ul>
       </div>
       <div>
-        <h4>Get in touch</h4>
+        <p class="foot-title">Get in touch</p>
         <ul>
           <li><a href="${SITE.phoneHref}">${SITE.phone}</a></li>
           <li><a href="mailto:${SITE.email}">${SITE.email}</a></li>
