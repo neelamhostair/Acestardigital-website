@@ -289,6 +289,7 @@ ul { padding: 0; margin: 0; list-style: none; }
 .page-hero { padding: 160px 0 70px; text-align: center; position: relative; overflow: hidden; }
 .page-hero::before { content: ""; position: absolute; width: 700px; height: 400px; left: 50%; top: -120px; transform: translateX(-50%); background: radial-gradient(ellipse, rgba(46,49,146,.25), transparent 65%); z-index: -1; }
 .page-hero p { max-width: 680px; margin: 0 auto; font-size: 1.1rem; }
+.page-hero p a { color: var(--brand); text-decoration: underline; }
 .crumbs { font-size: .85rem; color: var(--muted); margin-bottom: 1rem; }
 .crumbs a:hover { color: var(--brand); }
 
